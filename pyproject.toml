@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=64", "cffi>=1.0", "numpy"]
+requires = ["setuptools>=64", "cffi>=1.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pybirewirex"
-version = "0.2.3"
+version = "0.2.4"
 description = "Fast degree-preserving network rewiring — Python port of the BiRewire R package"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -94,6 +94,7 @@ addopts   = "-v --tb=short"
 build = "cp310-* cp311-* cp312-* cp313-*"
 skip  = "*-win32 *-manylinux_i686 pp*"
 build-frontend = "build[uv]"
+build-verbosity = 1
 
 [tool.cibuildwheel.macos]
 archs = ["x86_64", "arm64"]

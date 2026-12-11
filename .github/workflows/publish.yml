@@ -12,6 +12,7 @@ jobs:
     permissions:
       contents: read
     strategy:
+      fail-fast: false
       matrix:
         python: [cp310, cp311, cp312, cp313]
         platform:
