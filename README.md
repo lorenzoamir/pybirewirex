@@ -170,13 +170,19 @@ cd docs && make html
 
 ## Citation
 
-If you use PyBiRewireX in published research, please cite the original BiRewire
-paper:
+If you use PyBiRewireX in published research, please cite the original BiRewire paper:
 
-Iorio, F., Bernardo-Faura, M., Gobbi, A., Cokelaer, T., Jurman, G. and Saez-Rodriguez, J., 
+Iorio, F., Bernardo-Faura, M., Gobbi, A., Cokelaer, T., Jurman, G. and Saez-Rodriguez, J.
 **Efficient randomization of biological networks while preserving functional characterization of individual nodes.**
 _BMC Bioinformatics_, 17(1), p.542. (2016).
 [http://doi.org/10.1186/s12859-016-1402-1](http://doi.org/10.1186/s12859-016-1402-1)
+
+PyBiRewireX was developed as part of the following work. You can cite it if you need or want to refer specifically to this implementation:
+
+Nemati Fard, L.A., Arora, C., Miglionico, P. et al.
+**Communication breakdown and evolution of the cancer cell.**
+_Mol Syst Biol_ (2026).
+[https://doi.org/10.1038/s44320-026-00251-4](https://doi.org/10.1038/s44320-026-00251-4)
 
 ---
 
